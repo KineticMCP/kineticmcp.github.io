@@ -29,7 +29,8 @@ author:
   bio: "Building the missing layer above Salesforce"
 
 # la immagine di anteprima link per i social media
-og_image: "og-image/default-og-image.jpg"
+og_image: "og/logo-og.png"
+og_image_alt: "Logo KineticMCP"
 
 # collections:
 #   docs:
